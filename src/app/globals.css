@@ -66,6 +66,12 @@ body {
   animation: preloader-slide 1.2s ease-in-out infinite;
 }
 
+/* Select dropdown options */
+select option {
+  background: #141414;
+  color: #ffffff;
+}
+
 /* Selection color */
 ::selection {
   background: rgba(201, 169, 110, 0.3);
