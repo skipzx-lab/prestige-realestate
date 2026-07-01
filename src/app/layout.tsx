@@ -3,15 +3,15 @@ import { Playfair_Display, Inter } from "next/font/google";
 import "./globals.css";
 
 const playfair = Playfair_Display({
-  variable: "--font-display",
   subsets: ["latin"],
   display: "swap",
+  variable: "--font-display",
 });
 
 const inter = Inter({
-  variable: "--font-body",
   subsets: ["latin"],
   display: "swap",
+  variable: "--font-body",
 });
 
 export const metadata: Metadata = {
