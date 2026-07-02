@@ -14,14 +14,22 @@ export default function Hero() {
   return (
     <header className="relative min-h-screen flex items-center justify-center overflow-hidden">
       {/* Video background */}
-      <div className="absolute inset-0 z-0">
+      <div className="absolute inset-0 z-0 bg-dark">
         <video
           className="w-full h-full object-cover"
+          poster="/videos/hero-poster.jpg"
           autoPlay
           muted
           loop
           playsInline
+          preload="metadata"
         >
+          {/* Lighter 1080p source for phones, full 4K for larger screens */}
+          <source
+            src="/videos/hero-mobile.mp4"
+            type="video/mp4"
+            media="(max-width: 768px)"
+          />
           <source src="/videos/hero.mp4" type="video/mp4" />
         </video>
         <div className="absolute inset-0 bg-gradient-to-b from-dark/50 via-dark/30 via-70% to-dark/95" />
